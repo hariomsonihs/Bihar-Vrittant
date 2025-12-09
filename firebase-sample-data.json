@@ -1,0 +1,60 @@
+{
+  "sections": {
+    "history": {
+      "id": "history",
+      "name": "इतिहास",
+      "emoji": "📜",
+      "category": "history_politics",
+      "isActive": true,
+      "order": 1,
+      "items": {
+        "ancient": {
+          "id": "ancient",
+          "title": "प्राचीन बिहार",
+          "description": "मगध साम्राज्य, मौर्य वंश, नालंदा विश्वविद्यालय का गौरवशाली इतिहास",
+          "emoji": "🏛️",
+          "isActive": true,
+          "timestamp": 1640995200000,
+          "subItems": [
+            {
+              "title": "मगध साम्राज्य",
+              "description": "प्राचीन भारत का सबसे शक्तिशाली साम्राज्य",
+              "webUrl": "https://hi.wikipedia.org/wiki/मगध"
+            },
+            {
+              "title": "मौर्य वंश",
+              "description": "चंद्रगुप्त मौर्य और अशोक का शासनकाल",
+              "webUrl": "https://hi.wikipedia.org/wiki/मौर्य_साम्राज्य"
+            }
+          ]
+        },
+        "medieval": {
+          "id": "medieval",
+          "title": "मध्यकालीन बिहार",
+          "description": "मुगल काल और ब्रिटिश शासन के दौरान बिहार का इतिहास",
+          "emoji": "🕌",
+          "isActive": true,
+          "timestamp": 1640995200000
+        }
+      }
+    },
+    "politics": {
+      "id": "politics",
+      "name": "राजनीति व शासन",
+      "emoji": "🗳️",
+      "category": "history_politics",
+      "isActive": true,
+      "order": 2,
+      "items": {
+        "current_govt": {
+          "id": "current_govt",
+          "title": "वर्तमान सरकार",
+          "description": "नीतीश कुमार सरकार और वर्तमान राजनीतिक स्थिति",
+          "emoji": "👤",
+          "isActive": true,
+          "timestamp": 1640995200000
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "406993590954",
+    "project_id": "bihar-vrittant-b050f",
+    "storage_bucket": "bihar-vrittant-b050f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406993590954:android:c33d2e758c82277a80ced3",
+        "android_client_info": {
+          "package_name": "codevora.biharvrittant.bihar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgyfinc5ZXlWSotzVHj4fFYFPoZilSVKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base Mithila-inspired gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="#FFE8F5E8"
+                android:centerColor="#FFF3E5F5"
+                android:endColor="#FFFCE4EC" />
+        </shape>
+    </item>
+    
+    <!-- Subtle pattern overlay -->
+    <item android:alpha="0.15">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="400dp"
+                android:centerX="0.3"
+                android:centerY="0.2"
+                android:startColor="#40FF6B35"
+                android:endColor="#00FF6B35" />
+        </shape>
+    </item>
+    
+    <!-- Another radial pattern -->
+    <item android:alpha="0.1">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="300dp"
+                android:centerX="0.7"
+                android:centerY="0.8"
+                android:startColor="#40E91E63"
+                android:endColor="#00E91E63" />
+        </shape>
+    </item>
+    
+    <!-- Mithila art inspired subtle texture -->
+    <item android:alpha="0.08">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="sweep"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:startColor="#20FF9800"
+                android:centerColor="#20673AB7"
+                android:endColor="#20FF9800" />
+        </shape>
+    </item>
+</layer-list>

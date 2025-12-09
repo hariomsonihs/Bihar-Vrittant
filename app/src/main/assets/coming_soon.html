@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>जल्द आ रहा है | Coming Soon</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bihar-saffron: #FF9933;
+            --bihar-white: #FFFFFF;
+            --bihar-green: #138808;
+            --bihar-blue: #000080;
+            --bihar-gold: #FFD700;
+            --bihar-red: #DC143C;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg-gradient);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dark);
+        }
+
+        .coming-soon-container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            max-width: 500px;
+            margin: 20px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .construction-icon {
+            font-size: 80px;
+            color: var(--bihar-saffron);
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        .main-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--bihar-red);
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .message {
+            font-size: 16px;
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .progress-container {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 25px;
+            height: 8px;
+            margin: 25px 0;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            background: linear-gradient(90deg, var(--bihar-saffron), var(--bihar-gold));
+            height: 100%;
+            width: 75%;
+            border-radius: 25px;
+            animation: progressAnimation 3s ease-in-out infinite;
+        }
+
+        @keyframes progressAnimation {
+            0% { width: 60%; }
+            50% { width: 85%; }
+            100% { width: 75%; }
+        }
+
+        .features-list {
+            text-align: left;
+            margin: 25px 0;
+            background: rgba(255, 153, 51, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            border-left: 4px solid var(--bihar-saffron);
+        }
+
+        .features-list h4 {
+            color: var(--bihar-red);
+            margin-bottom: 15px;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .features-list ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features-list li {
+            padding: 8px 0;
+            color: var(--text-dark);
+            font-size: 14px;
+        }
+
+        .features-list li:before {
+            content: "✓";
+            color: var(--bihar-green);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, var(--bihar-saffron), var(--bihar-gold));
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 25px;
+        }
+
+        .contact-info h4 {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .contact-info p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255, 153, 51, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--bihar-saffron);
+            animation: spin 1s ease-in-out infinite;
+            margin-right: 10px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .emoji {
+            font-size: 24px;
+            margin: 0 5px;
+        }
+
+        @media (max-width: 768px) {
+            .coming-soon-container {
+                padding: 30px 20px;
+                margin: 15px;
+            }
+            
+            .main-title {
+                font-size: 28px;
+            }
+            
+            .construction-icon {
+                font-size: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="coming-soon-container">
+        <div class="construction-icon">
+            <i class="fas fa-tools"></i>
+        </div>
+        
+        <h1 class="main-title">जल्द आ रहा है!</h1>
+        <h2 class="subtitle">Coming Soon</h2>
+        
+        <p class="message">
+            <span class="spinner"></span>
+            हम इस जिले के लिए एक शानदार और विस्तृत पेज बनाने में कड़ी मेहनत कर रहे हैं। 
+            कृपया थोड़ा इंतजार करें... <span class="emoji">🚧</span>
+        </p>
+        
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+        
+        <div class="features-list">
+            <h4>आने वाली सुविधाएं <span class="emoji">✨</span></h4>
+            <ul>
+                <li>जिले का संपूर्ण इतिहास और भूगोल</li>
+                <li>पर्यटन स्थलों की विस्तृत जानकारी</li>
+                <li>स्थानीय संस्कृति और परंपराएं</li>
+                <li>प्रशासनिक जानकारी और संपर्क</li>
+                <li>शिक्षा और स्वास्थ्य सुविधाएं</li>
+                <li>व्यापार और उद्योग की जानकारी</li>
+                <li>हाई-क्वालिटी फोटो गैलरी</li>
+                <li>इंटरैक्टिव मैप्स और चार्ट्स</li>
+            </ul>
+        </div>
+        
+        <div class="contact-info">
+            <h4><i class="fas fa-envelope"></i> हमसे जुड़ें</h4>
+            <p>
+                अगर आपके पास इस जिले की कोई विशेष जानकारी या सुझाव है, 
+                तो कृपया हमसे संपर्क करें। आपका योगदान इस पेज को और भी बेहतर बनाएगा!
+            </p>
+        </div>
+        
+        <p style="margin-top: 20px; font-size: 12px; color: var(--text-light);">
+            <i class="fas fa-heart" style="color: var(--bihar-red);"></i> 
+            बिहार वृतांत टीम द्वारा प्रेम से बनाया जा रहा है
+        </p>
+    </div>
+</body>
+</html>

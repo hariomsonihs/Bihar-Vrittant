@@ -1,0 +1,94 @@
+{
+  "sections": {
+    "bihar_history": {
+      "title": "बिहार का इतिहास",
+      "description": "बिहार के गौरवशाली इतिहास की जानकारी",
+      "emoji": "🏛️",
+      "category": "history",
+      "order": 1,
+      "isActive": true,
+      "createdAt": 1703097600000,
+      "updatedAt": 1703097600000,
+      "items": {
+        "ancient_bihar": {
+          "title": "प्राचीन बिहार",
+          "description": "मगध साम्राज्य से लेकर गुप्त काल तक का इतिहास",
+          "url": "https://example.com/ancient-bihar",
+          "emoji": "⚱️",
+          "isActive": true,
+          "createdAt": 1703097600000,
+          "updatedAt": 1703097600000
+        },
+        "medieval_bihar": {
+          "title": "मध्यकालीन बिहार",
+          "description": "मुगल काल और सुल्तानत का दौर",
+          "url": "https://example.com/medieval-bihar",
+          "emoji": "🏰",
+          "isActive": true,
+          "createdAt": 1703097600000,
+          "updatedAt": 1703097600000
+        }
+      }
+    },
+    "bihar_politics": {
+      "title": "बिहार की राजनीति",
+      "description": "बिहार की राजनीतिक स्थिति और नेताओं की जानकारी",
+      "emoji": "🗳️",
+      "category": "politics",
+      "order": 2,
+      "isActive": true,
+      "createdAt": 1703097600000,
+      "updatedAt": 1703097600000,
+      "items": {
+        "current_government": {
+          "title": "वर्तमान सरकार",
+          "description": "बिहार की वर्तमान सरकार और नीतियां",
+          "url": "https://example.com/current-government",
+          "emoji": "🏛️",
+          "isActive": true,
+          "createdAt": 1703097600000,
+          "updatedAt": 1703097600000
+        },
+        "political_parties": {
+          "title": "राजनीतिक दल",
+          "description": "बिहार के प्रमुख राजनीतिक दल",
+          "url": "https://example.com/political-parties",
+          "emoji": "🎭",
+          "isActive": true,
+          "createdAt": 1703097600000,
+          "updatedAt": 1703097600000
+        }
+      }
+    },
+    "bihar_culture": {
+      "title": "बिहार की संस्कृति",
+      "description": "बिहार की समृद्ध सांस्कृतिक विरासत",
+      "emoji": "🎨",
+      "category": "culture",
+      "order": 3,
+      "isActive": true,
+      "createdAt": 1703097600000,
+      "updatedAt": 1703097600000,
+      "items": {
+        "festivals": {
+          "title": "त्योहार",
+          "description": "बिहार के प्रमुख त्योहार और उत्सव",
+          "url": "https://example.com/bihar-festivals",
+          "emoji": "🎉",
+          "isActive": true,
+          "createdAt": 1703097600000,
+          "updatedAt": 1703097600000
+        },
+        "art_forms": {
+          "title": "कला रूप",
+          "description": "मधुबनी पेंटिंग और अन्य कला रूप",
+          "url": "https://example.com/bihar-art",
+          "emoji": "🖼️",
+          "isActive": true,
+          "createdAt": 1703097600000,
+          "updatedAt": 1703097600000
+        }
+      }
+    }
+  }
+}

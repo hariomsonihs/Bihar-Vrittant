@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>पश्चिमी चंपारण जिला | West Champaran District</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bihar-saffron: #FF9933;
+            --bihar-white: #FFFFFF;
+            --bihar-green: #138808;
+            --bihar-blue: #000080;
+            --bihar-gold: #FFD700;
+            --bihar-red: #DC143C;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --card-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+            --glass-bg: rgba(255, 255, 255, 0.25);
+            --glass-border: rgba(255, 255, 255, 0.18);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--bg-gradient);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .app-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            min-height: 100vh;
+            position: relative;
+        }
+
+        .app-header {
+            background: linear-gradient(135deg, var(--bihar-saffron) 0%, var(--bihar-red) 50%, var(--bihar-green) 100%);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .fallback-logo {
+            width: 60px;
+            height: 60px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+        }
+
+        .header-text {
+            flex: 1;
+        }
+
+        .app-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            letter-spacing: 0.5px;
+        }
+
+        .app-subtitle {
+            font-size: 13px;
+            opacity: 0.9;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        .content-section {
+            margin: 20px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--bihar-saffron);
+        }
+
+        .section-icon {
+            font-size: 24px;
+            margin-right: 10px;
+            color: var(--bihar-saffron);
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background: rgba(255,255,255,0.9);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .data-table th {
+            background: var(--bihar-saffron);
+            color: white;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+        .data-table td {
+            padding: 10px;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            font-size: 13px;
+        }
+
+        .highlight-text {
+            color: var(--bihar-red);
+            font-weight: 600;
+        }
+
+        .info-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .info-list li {
+            padding: 8px 0;
+            border-left: 3px solid var(--bihar-saffron);
+            padding-left: 15px;
+            margin: 5px 0;
+            background: rgba(255,153,51,0.1);
+            border-radius: 0 10px 10px 0;
+        }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .info-card {
+            background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7));
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .card-icon {
+            font-size: 30px;
+            margin-bottom: 10px;
+            color: var(--bihar-saffron);
+        }
+
+        .card-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 120px;
+            background: linear-gradient(135deg, var(--bihar-gold), var(--bihar-saffron));
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            margin: 10px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .content-section {
+                margin: 15px;
+                padding: 15px;
+            }
+            
+            .app-header {
+                padding: 12px 15px;
+            }
+            
+            .app-title {
+                font-size: 18px;
+            }
+            
+            .app-subtitle {
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="app-container">
+    <!-- Header -->
+    <div class="app-header">
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="fallback-logo">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <div class="header-text">
+                    <div class="app-title">पश्चिमी चंपारण जिला</div>
+                    <div class="app-subtitle">West Champaran District | बेतिया मुख्यालय</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About District -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-info-circle section-icon"></i>
+            <div class="section-title">जिले के बारे में</div>
+        </div>
+        <p style="margin-bottom: 15px; line-height: 1.6;">
+            पश्चिमी चंपारण जिला 1972 में पुराने चंपारण जिले के पुनर्गठन के परिणामस्वरूप बनाया गया था। 
+            यह पहले सारण जिले का एक उपखंड था और फिर चंपारण जिले का, जिसका मुख्यालय बेतिया है। 
+            कहा जाता है कि बेतिया का नाम बैंत (बेंत) के पौधों से मिला है जो इस जिले में आमतौर पर पाए जाते हैं।
+        </p>
+        <div class="image-placeholder">
+            <i class="fas fa-image" style="margin-right: 10px;"></i>
+            बेतिया शहर का दृश्य
+        </div>
+    </div>
+
+    <!-- Brief History -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-history section-icon"></i>
+            <div class="section-title">संक्षिप्त इतिहास</div>
+        </div>
+        <p style="margin-bottom: 15px;">
+            चंपारण नाम "चम्पक अरण्य" का अपभ्रंश है, जो उस समय का नाम है जब यह जिला चम्पा (मैग्नोलिया) 
+            के पेड़ों के जंगल का एक क्षेत्र था और एकांत तपस्वियों का निवास स्थान था।
+        </p>
+        
+        <ul class="info-list">
+            <li><strong>प्राचीन काल:</strong> विदेह साम्राज्य का हिस्सा, फिर वृज्जि गणराज्य</li>
+            <li><strong>मौर्य काल:</strong> अजातशत्रु द्वारा विजय के बाद मौर्य शासन</li>
+            <li><strong>गुप्त काल:</strong> गुप्त साम्राज्य के अधीन, हर्ष के शासनकाल में ह्वेन त्सांग की यात्रा</li>
+            <li><strong>मध्यकाल:</strong> पाल वंश (750-1155 AD), फिर मुस्लिम शासन</li>
+            <li><strong>ब्रिटिश काल:</strong> बेतिया राज का इतिहास, महाराजा जुगल किशोर सिंह</li>
+            <li><strong>स्वतंत्रता संग्राम:</strong> 1917 में गांधी जी का चंपारण सत्याग्रह</li>
+        </ul>
+
+        <div class="image-placeholder">
+            <i class="fas fa-monument" style="margin-right: 10px;"></i>
+            चंपारण सत्याग्रह स्मारक
+        </div>
+    </div>
+
+    <!-- District at a Glance -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-eye section-icon"></i>
+            <div class="section-title">पश्चिमी चंपारण जिला एक नजर में</div>
+        </div>
+        
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>विवरण</th>
+                    <th>जानकारी</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>स्थिति</td><td>26°16′ से 27°31′ उत्तरी अक्षांश और 83°50′ से 85°18′ पूर्वी देशांतर</td></tr>
+                <tr><td>कुल क्षेत्रफल</td><td class="highlight-text">5228 वर्ग किमी</td></tr>
+                <tr><td>जिला मुख्यालय</td><td class="highlight-text">बेतिया</td></tr>
+                <tr><td>पटना से दूरी</td><td>210 किमी (सड़क मार्ग से)</td></tr>
+                <tr><td>पुलिस जिले</td><td>1. बेतिया 2. बगहा</td></tr>
+                <tr><td>उपखंड</td><td>1. बेतिया 2. नरकटियागंज 3. बगहा</td></tr>
+                <tr><td>विकास खंड</td><td class="highlight-text">18</td></tr>
+                <tr><td>पंचायतें</td><td class="highlight-text">315</td></tr>
+                <tr><td>गांव</td><td class="highlight-text">1483</td></tr>
+                <tr><td>रेलवे ट्रैक</td><td>220 किमी</td></tr>
+            </tbody>
+        </table>
+
+        <div class="cards-container">
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-globe"></i></div>
+                <div class="card-title">नेपाल सीमा: 35 किमी</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-mountain"></i></div>
+                <div class="card-title">5 सीमावर्ती ब्लॉक</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-map"></i></div>
+                <div class="card-title">अंतर्राष्ट्रीय महत्व</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-tree"></i></div>
+                <div class="card-title">वन क्षेत्र: 2,26,790 एकड़</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Boundaries -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-compass section-icon"></i>
+            <div class="section-title">सीमाएं</div>
+        </div>
+        
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>दिशा</th>
+                    <th>सीमा</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>उत्तर</td><td>नेपाल का पहाड़ी क्षेत्र</td></tr>
+                <tr><td>दक्षिण</td><td>गोपालगंज और पूर्वी चंपारण जिले का हिस्सा</td></tr>
+                <tr><td>पूर्व</td><td>पूर्वी चंपारण जिला</td></tr>
+                <tr><td>पश्चिम</td><td>उत्तर प्रदेश के पडरौना और देवरिया जिले</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Education -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-graduation-cap section-icon"></i>
+            <div class="section-title">शिक्षा</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            इस जिले की साक्षरता दर 39.63% है। उत्तरी बिहार में कुछ बेहतरीन स्कूल इस जिले में हैं।
+        </p>
+        
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>शिक्षण संस्थान</th>
+                    <th>संख्या</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>सरकारी प्राथमिक स्कूल</td><td class="highlight-text">1340</td></tr>
+                <tr><td>मध्य स्कूल</td><td class="highlight-text">284</td></tr>
+                <tr><td>हाई स्कूल</td><td class="highlight-text">68</td></tr>
+                <tr><td>संघटक कॉलेज</td><td class="highlight-text">3</td></tr>
+                <tr><td>औद्योगिक प्रशिक्षण संस्थान</td><td class="highlight-text">1</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Industrialization -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-industry section-icon"></i>
+            <div class="section-title">औद्योगीकरण</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            कृषि पश्चिमी चंपारण के लोगों की आय का मुख्य स्रोत है। यहां कुछ कृषि आधारित उद्योग फले-फूले हैं।
+        </p>
+        
+        <ul class="info-list">
+            <li><strong>चीनी मिलें:</strong> मझौलिया, बगहा, रामनगर, नरकटियागंज, चनपटिया और लौरिया</li>
+            <li><strong>चावल मिलें:</strong> सफलतापूर्वक चल रही हैं और उत्पादन का विपणन जिले के बाहर किया जा रहा है</li>
+            <li><strong>कुटीर उद्योग:</strong> गुड़, टोकरी, रस्सी, चटाई बुनाई आदि</li>
+            <li><strong>स्थानीय उत्पाद:</strong> प्राकृतिक और कृषि उत्पादों पर आधारित</li>
+        </ul>
+
+        <div class="image-placeholder">
+            <i class="fas fa-factory" style="margin-right: 10px;"></i>
+            चीनी मिल और कृषि उद्योग
+        </div>
+    </div>
+
+    <!-- Land Use Pattern -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-seedling section-icon"></i>
+            <div class="section-title">भूमि उपयोग पैटर्न</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            मुख्यतः तीन प्रकार की फसलें इस जिले में उगाई जाती हैं - भदई (शरद ऋतु), अगहनी (खरीफ) और रबी (वसंत ऋतु)।
+        </p>
+        
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>भूमि का प्रकार</th>
+                    <th>क्षेत्रफल (एकड़)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>जिले का कुल क्षेत्रफल</td><td class="highlight-text">11,96,819</td></tr>
+                <tr><td>वन भूमि</td><td class="highlight-text">2,26,790</td></tr>
+                <tr><td>कृषि भूमि</td><td class="highlight-text">5,15,097</td></tr>
+                <tr><td>गैर-कृषि भूमि</td><td class="highlight-text">68,283</td></tr>
+                <tr><td>पानी के नीचे भूमि</td><td class="highlight-text">1,73,078</td></tr>
+                <tr><td>घरेलू भूमि</td><td class="highlight-text">1,84,764</td></tr>
+            </tbody>
+        </table>
+
+        <div class="cards-container">
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-corn"></i></div>
+                <div class="card-title">भदई: मक्का, गन्ना</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-rice"></i></div>
+                <div class="card-title">अगहनी: धान, आलू</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-wheat"></i></div>
+                <div class="card-title">रबी: गेहूं, जौ, अरहर</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-water"></i></div>
+                <div class="card-title">उत्तरी क्षेत्र: धान मुख्य</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Natural Divisions -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-mountain section-icon"></i>
+            <div class="section-title">प्राकृतिक विभाजन</div>
+        </div>
+        
+        <ul class="info-list">
+            <li><strong>पहाड़ी क्षेत्र:</strong> उत्तर में सोमेश्वर और दून श्रेणी, हिमालय की तलहटी</li>
+            <li><strong>तराई क्षेत्र:</strong> मुख्यतः थारू जनजाति द्वारा आबाद</li>
+            <li><strong>उपजाऊ मैदान:</strong> जिले का शेष भाग, छोटी गंडक नदी द्वारा विभाजित</li>
+            <li><strong>उत्तरी भाग:</strong> पुराने जलोढ़ से बना, निचली भूमि का काफी क्षेत्र</li>
+            <li><strong>दक्षिणी भाग:</strong> ऊंची भूमि, बड़े दलदली गड्ढे (चौर)</li>
+        </ul>
+
+        <div class="image-placeholder">
+            <i class="fas fa-landscape" style="margin-right: 10px;"></i>
+            प्राकृतिक भूगोल और नदी तंत्र
+        </div>
+    </div>
+
+    <!-- Climate -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-cloud-sun section-icon"></i>
+            <div class="section-title">जलवायु परिस्थितियां</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            जिले की जलवायु आसपास के जिलों की तुलना में ठंडी और नम है। तराई क्षेत्र को अस्वास्थ्यकर माना जाता है।
+        </p>
+        
+        <ul class="info-list">
+            <li><strong>सर्दी:</strong> नवंबर से फरवरी तक</li>
+            <li><strong>गर्मी:</strong> अधिकतम तापमान 43° सेल्सियस तक</li>
+            <li><strong>बारिश:</strong> जून के अंत में शुरू, सामान्य वार्षिक वर्षा लगभग 56 इंच</li>
+            <li><strong>सर्दी की बारिश:</strong> कुछ सर्दी की बारिश भी होती है</li>
+        </ul>
+    </div>
+
+    <!-- Communication -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-road section-icon"></i>
+            <div class="section-title">संचार और परिवहन</div>
+        </div>
+        
+        <ul class="info-list">
+            <li><strong>राष्ट्रीय राजमार्ग:</strong> NH 28B जिले से होकर गुजरता है</li>
+            <li><strong>रेलवे:</strong> 1888 में बेतिया को मुजफ्फरपुर से जोड़ा गया</li>
+            <li><strong>रेल लाइन विस्तार:</strong> भिकना थोरी (नेपाल सीमा) तक</li>
+            <li><strong>नरकटियागंज-बैरगनिया:</strong> रक्सौल के रास्ते रेल लाइन</li>
+            <li><strong>छितौनी रेल पुल:</strong> गोरखपुर, लखनऊ, दिल्ली, मुंबई से सीधा संपर्क</li>
+            <li><strong>हवाई अड्डे:</strong> बेतिया और वाल्मीकिनगर में छोटे विमानों के लिए</li>
+        </ul>
+
+        <div class="image-placeholder">
+            <i class="fas fa-train" style="margin-right: 10px;"></i>
+            रेलवे स्टेशन और परिवहन नेटवर्क
+        </div>
+    </div>
+
+    <!-- Flora & Fauna -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-leaf section-icon"></i>
+            <div class="section-title">वनस्पति और जीव-जंतु</div>
+        </div>
+        
+        <div class="cards-container">
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-tree"></i></div>
+                <div class="card-title">वृक्ष: साल, सिसम, तून, खैर</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-seedling"></i></div>
+                <div class="card-title">तराई: बांस, सबाई घास</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-paw"></i></div>
+                <div class="card-title">जानवर: बाघ, तेंदुआ, जंगली सूअर</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-dove"></i></div>
+                <div class="card-title">पक्षी: बटेर, मैना, श्राइक</div>
+            </div>
+        </div>
+        
+        <ul class="info-list">
+            <li><strong>वन क्षेत्र:</strong> उत्तरी पथ में सीमित, सुमेश्वर और दून श्रेणियों में</li>
+            <li><strong>वन्यजीव:</strong> बाघ, तेंदुआ, नीलगाय, बंदर, भालू, हिरण, सांभर, बाइसन</li>
+            <li><strong>मछली:</strong> रेहू, नैनी, कतला, टेंगरा, बुआइल, सौरी, बरारी</li>
+            <li><strong>सरीसृप:</strong> सांप आम हैं, मगरमच्छ बड़ी नदियों में मिलते हैं</li>
+        </ul>
+    </div>
+
+    <!-- Irrigation -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-tint section-icon"></i>
+            <div class="section-title">सिंचाई सुविधाएं</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            तिरहुत, त्रिवेणी और डोन नहरें इस जिले में काम करने वाली सबसे प्रमुख नहरें हैं।
+        </p>
+        
+        <ul class="info-list">
+            <li><strong>जल आपूर्ति:</strong> वाल्मीकिनगर में गंडक नदी से</li>
+            <li><strong>मुख्य नदियां:</strong> गंडक (नारायणी) और सिकरहना (छोटी गंडक)</li>
+            <li><strong>सिंचाई नेटवर्क:</strong> जिले के उत्तरी भाग से नेपाल सीमा तक</li>
+        </ul>
+    </div>
+
+    <!-- Livestock -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-horse section-icon"></i>
+            <div class="section-title">पशुधन</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            यह जिला खेती के लिए पशुधन पर बहुत निर्भर है। हल के मवेशी स्थानीय रूप से पाले जाते हैं।
+        </p>
+        
+        <ul class="info-list">
+            <li><strong>बैल:</strong> जिले में कई अच्छी तरह से पाले गए बैल दिखाई देते हैं</li>
+            <li><strong>भैंस:</strong> दूध का मुख्य स्रोत, आम तौर पर छोटे प्रकार के लेकिन अच्छी स्थिति में</li>
+            <li><strong>गाड़ी बैल:</strong> विशेष रूप से अच्छी नस्ल के</li>
+        </ul>
+    </div>
+
+    <!-- Mines & Minerals -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-gem section-icon"></i>
+            <div class="section-title">खदानें और खनिज</div>
+        </div>
+        
+        <ul class="info-list">
+            <li><strong>शिवालिक श्रेणी:</strong> दून और सुमेश्वर पहाड़ियां, खराब संकुचित बलुआ पत्थर</li>
+            <li><strong>कंकड़:</strong> जिले के कुछ हिस्सों में बलुआ पत्थर की परतें</li>
+            <li><strong>शोरा:</strong> लगभग हर जगह पाया जाता है</li>
+        </ul>
+    </div>
+
+    <!-- Trade & Commerce -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-handshake section-icon"></i>
+            <div class="section-title">व्यापार और वाणिज्य</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            जिले के समृद्ध जंगलों ने लकड़ी के एक फलते-फूलते व्यापार के दरवाजे खोले हैं।
+        </p>
+        
+        <ul class="info-list">
+            <li><strong>भारत-नेपाल व्यापार:</strong> जिले के माध्यम से अच्छी मात्रा में व्यापार</li>
+            <li><strong>आयात:</strong> नेपाली चावल, लकड़ी और मसाले</li>
+            <li><strong>निर्यात:</strong> वस्त्र, पेट्रोलियम उत्पाद आदि</li>
+            <li><strong>मुख्य व्यापारिक केंद्र:</strong> बगहा, बेतिया, चनपटिया, नरकटियागंज</li>
+        </ul>
+
+        <div class="image-placeholder">
+            <i class="fas fa-store" style="margin-right: 10px;"></i>
+            व्यापारिक केंद्र और बाजार
+        </div>
+    </div>
+
+    <!-- Helpline Directory -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-phone section-icon"></i>
+            <div class="section-title">हेल्पलाइन निर्देशिका</div>
+        </div>
+        
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>विभाग</th>
+                    <th>हेल्पलाइन नंबर</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>जिज्ञासा (सामान्य जानकारी)</td><td class="highlight-text">0612-2233333</td></tr>
+                <tr><td>पुलिस हेल्पलाइन</td><td class="highlight-text">1860 345 6999</td></tr>
+                <tr><td>कृषि (किसान कॉल सेंटर)</td><td class="highlight-text">1551 / 18001801551</td></tr>
+                <tr><td>आपदा नियंत्रण कक्ष</td><td class="highlight-text">06252-242418</td></tr>
+                <tr><td>सतर्कता</td><td class="highlight-text">1800110180</td></tr>
+                <tr><td>बाल हेल्पलाइन</td><td class="highlight-text">1098</td></tr>
+                <tr><td>पुलिस</td><td class="highlight-text">100</td></tr>
+                <tr><td>एम्बुलेंस</td><td class="highlight-text">102</td></tr>
+                <tr><td>फायर ब्रिगेड</td><td class="highlight-text">101</td></tr>
+                <tr><td>नियंत्रण कक्ष</td><td class="highlight-text">06254-232534</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- STD & PIN Codes -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-map-pin section-icon"></i>
+            <div class="section-title">STD और PIN कोड</div>
+        </div>
+        
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>स्थान</th>
+                    <th>STD कोड</th>
+                    <th>PIN कोड</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>बेतिया</td><td class="highlight-text">06254</td><td class="highlight-text">845438</td></tr>
+                <tr><td>बगहा</td><td class="highlight-text">06251</td><td class="highlight-text">845101</td></tr>
+                <tr><td>नरकटियागंज</td><td class="highlight-text">06253</td><td class="highlight-text">845455</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Public Utilities -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-building section-icon"></i>
+            <div class="section-title">सार्वजनिक उपयोगिताएं</div>
+        </div>
+        
+        <div class="cards-container">
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-university"></i></div>
+                <div class="card-title">बैंक</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="card-title">कॉलेज/विश्वविद्यालय</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-bolt"></i></div>
+                <div class="card-title">बिजली</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-hospital"></i></div>
+                <div class="card-title">अस्पताल</div>
+            </div>
+        </div>
+
+        <ul class="info-list">
+            <li><strong>प्रमुख बैंक:</strong> स्टेट बैंक ऑफ इंडिया, बेतिया</li>
+            <li><strong>मेडिकल कॉलेज:</strong> सरकारी मेडिकल कॉलेज, बेतिया</li>
+            <li><strong>प्रमुख कॉलेज:</strong> महारानी जानकी कुंवर कॉलेज, राम लखन सिंह यादव कॉलेज</li>
+            <li><strong>बिजली:</strong> उत्तर बिहार पावर डिस्ट्रिब्यूशन कंपनी लिमिटेड</li>
+        </ul>
+    </div>
+
+    <!-- How to Reach -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-route section-icon"></i>
+            <div class="section-title">कैसे पहुंचें</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            बेतिया रेलवे स्टेशन बिहार राज्य में स्थित है। यह पश्चिम चंपारण, बेतिया में स्थित है।
+        </p>
+        
+        <ul class="info-list">
+            <li><strong>रेलवे:</strong> समस्तीपुर जंक्शन से संबद्ध, पूर्व मध्य रेलवे लाइन का हिस्सा</li>
+            <li><strong>निकटतम स्टेशन:</strong> कुमारबाग और मझौलिया</li>
+            <li><strong>प्रमुख जंक्शन:</strong> सीवान जंक्शन पास में स्थित</li>
+            <li><strong>हवाई अड्डा:</strong> गोरखपुर एयरपोर्ट निकटतम</li>
+            <li><strong>एक्सप्रेस ट्रेनें:</strong> लगभग 18 एक्सप्रेस ट्रेनें यहां रुकती हैं</li>
+        </ul>
+
+        <div class="image-placeholder">
+            <i class="fas fa-train" style="margin-right: 10px;"></i>
+            बेतिया रेलवे स्टेशन और कनेक्टिविटी
+        </div>
+    </div>
+
+    <!-- Culture & Heritage -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-theater-masks section-icon"></i>
+            <div class="section-title">संस्कृति और विरासत</div>
+        </div>
+        
+        <p style="margin-bottom: 15px;">
+            पश्चिमी चंपारण का समृद्ध इतिहास और सांस्कृतिक विरासत है। यह गांधी जी के चंपारण सत्याग्रह का केंद्र था।
+        </p>
+        
+        <ul class="info-list">
+            <li><strong>बेतिया राज:</strong> महाराजा हरेंद्र किशोर सिंह का महल</li>
+            <li><strong>ब्रिटिश राज पैलेस:</strong> 1910 में कलकत्ता के ग्राहम पैलेस की तर्ज पर निर्मित</li>
+            <li><strong>चंपारण सत्याग्रह:</strong> 1917 में गांधी जी का आंदोलन</li>
+            <li><strong>राज कुमार शुक्ला:</strong> चंपारण के नील किसान, गांधी जी को लाने वाले</li>
+        </ul>
+
+        <div class="image-placeholder">
+            <i class="fas fa-monument" style="margin-right: 10px;"></i>
+            बेतिया राज पैलेस और ऐतिहासिक स्मारक
+        </div>
+    </div>
+
+    <!-- Tourist Places -->
+    <div class="content-section">
+        <div class="section-header">
+            <i class="fas fa-camera section-icon"></i>
+            <div class="section-title">पर्यटन स्थल</div>
+        </div>
+        
+        <div class="cards-container">
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-water"></i></div>
+                <div class="card-title">वाल्मीकि नगर बैराज</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-tree"></i></div>
+                <div class="card-title">वाल्मीकि राष्ट्रीय उद्यान</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-monument"></i></div>
+                <div class="card-title">लौरिया नंदनगढ़</div>
+            </div>
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-home"></i></div>
+                <div class="card-title">भीतिहरवा आश्रम</div>
+            </div>
+        </div>
+        
+        <p style="margin-top: 15px; font-size: 14px;">
+            <strong>वाल्मीकि नगर:</strong> पहले भैंसा लोटन के नाम से जाना जाता था, यह एक प्रसिद्ध पर्यटन स्थल है 
+            जहां गंडक नदी पर बांध बनाया गया है (गंडक परियोजना)।
+        </p>
+
+        <div class="image-placeholder">
+            <i class="fas fa-camera" style="margin-right: 10px;"></i>
+            वाल्मीकि नगर बैराज और पर्यटन स्थल
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="content-section" style="background: var(--text-dark); color: white;">
+        <div class="section-header" style="border-bottom-color: var(--bihar-saffron);">
+            <i class="fas fa-info-circle section-icon" style="color: var(--bihar-saffron);"></i>
+            <div class="section-title" style="color: white;">संपर्क जानकारी</div>
+        </div>
+        <div style="text-align: center;">
+            <p style="margin-bottom: 15px;">
+                <strong>जिला मजिस्ट्रेट:</strong> श्री धर्मेंद्र कुमार (IAS)<br>
+                <strong>ईमेल:</strong> dm-bettiah.bih@nic.in<br>
+                <strong>टोल फ्री:</strong> 1950<br>
+                <strong>फोन:</strong> 06254-242534(O), 232535(R)
+            </p>
+            <p style="font-size: 12px; opacity: 0.8;">
+                स्रोत: पश्चिमी चंपारण जिला प्रशासन | बिहार सरकार
+            </p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

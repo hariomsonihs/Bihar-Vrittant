@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- मुख्य अनुभाग -->
+    <group android:id="@+id/group_main" android:checkableBehavior="single">
+        <item android:title="🏠 मुख्य अनुभाग">
+            <menu>
+                <item
+                    android:id="@+id/nav_drawer_home"
+                    android:icon="@drawable/ic_home"
+                    android:title="@string/nav_home" />
+                <item
+                    android:id="@+id/nav_drawer_about_bihar"
+                    android:icon="@drawable/ic_explore"
+                    android:title="@string/drawer_about_bihar" />
+                <item
+                    android:id="@+id/nav_drawer_map"
+                    android:icon="@drawable/ic_districts"
+                    android:title="@string/drawer_map" />
+            </menu>
+        </item>
+    </group>
+    
+    <!-- इतिहास व राजनीति -->
+    <group android:id="@+id/group_history_politics" android:checkableBehavior="single">
+        <item android:title="📜 इतिहास व राजनीति">
+            <menu>
+                <item
+                    android:id="@+id/nav_drawer_history"
+                    android:icon="@drawable/ic_explore"
+                    android:title="📜 इतिहास" />
+                <item
+                    android:id="@+id/nav_drawer_politics"
+                    android:icon="@drawable/ic_schemes"
+                    android:title="🗳️ राजनीति व शासन" />
+                <item
+                    android:id="@+id/nav_drawer_administration"
+                    android:icon="@drawable/ic_districts"
+                    android:title="🏢 प्रशासनिक व्यवस्था" />
+                <item
+                    android:id="@+id/nav_drawer_departments"
+                    android:icon="@drawable/ic_schemes"
+                    android:title="💼 सरकारी विभाग" />
+            </menu>
+        </item>
+    </group>
+    
+    <!-- समाज व संस्कृति -->
+    <group android:id="@+id/group_society_culture" android:checkableBehavior="single">
+        <item android:title="🎭 समाज व संस्कृति">
+            <menu>
+                <item
+                    android:id="@+id/nav_drawer_culture"
+                    android:icon="@drawable/ic_explore"
+                    android:title="@string/drawer_culture" />
+                <item
+                    android:id="@+id/nav_drawer_tourism"
+                    android:icon="@drawable/ic_districts"
+                    android:title="@string/drawer_tourism" />
+                <item
+                    android:id="@+id/nav_drawer_demographics"
+                    android:icon="@drawable/ic_explore"
+                    android:title="👨👩👧👦 जनसंख्या आंकड़े" />
+                <item
+                    android:id="@+id/nav_drawer_pride"
+                    android:icon="@drawable/ic_schemes"
+                    android:title="🧿 बिहार का गौरव" />
+                <item
+                    android:id="@+id/nav_drawer_geography"
+                    android:icon="@drawable/ic_districts"
+                    android:title="🌍 भूगोल व पर्यावरण" />
+            </menu>
+        </item>
+    </group>
+    
+    <!-- विकास व अर्थव्यवस्था -->
+    <group android:id="@+id/group_development" android:checkableBehavior="single">
+        <item android:title="💰 विकास व अर्थव्यवस्था">
+            <menu>
+                <item
+                    android:id="@+id/nav_drawer_economy"
+                    android:icon="@drawable/ic_schemes"
+                    android:title="@string/drawer_economy" />
+                <item
+                    android:id="@+id/nav_drawer_agriculture"
+                    android:icon="@drawable/ic_explore"
+                    android:title="🧑🌾 कृषि विकास" />
+                <item
+                    android:id="@+id/nav_drawer_infrastructure"
+                    android:icon="@drawable/ic_districts"
+                    android:title="🏗️ अवसंरचना विकास" />
+                <item
+                    android:id="@+id/nav_drawer_technology"
+                    android:icon="@drawable/ic_news"
+                    android:title="🧑💻 तकनीक व नवाचार" />
+            </menu>
+        </item>
+    </group>
+    
+    <!-- सेवाएं व सुविधाएं -->
+    <group android:id="@+id/group_services" android:checkableBehavior="single">
+        <item android:title="🏥 सेवाएं व सुविधाएं">
+            <menu>
+                <item
+                    android:id="@+id/nav_drawer_education"
+                    android:icon="@drawable/ic_news"
+                    android:title="@string/drawer_education" />
+                <item
+                    android:id="@+id/nav_drawer_health"
+                    android:icon="@drawable/ic_news"
+                    android:title="🚑 स्वास्थ्य सेवाएं" />
+                <item
+                    android:id="@+id/nav_drawer_government"
+                    android:icon="@drawable/ic_schemes"
+                    android:title="@string/drawer_government" />
+                <item
+                    android:id="@+id/nav_drawer_official_links"
+                    android:icon="@drawable/ic_news"
+                    android:title="@string/drawer_official_links" />
+            </menu>
+        </item>
+    </group>
+    
+    <!-- ज्ञान व मनोरंजन -->
+    <group android:id="@+id/group_knowledge" android:checkableBehavior="single">
+        <item android:title="📚 ज्ञान व मनोरंजन">
+            <menu>
+                <item
+                    android:id="@+id/nav_drawer_knowledge"
+                    android:icon="@drawable/ic_explore"
+                    android:title="📖 ज्ञान केंद्र" />
+                <item
+                    android:id="@+id/nav_drawer_gallery"
+                    android:icon="@drawable/ic_explore"
+                    android:title="🧩 बिहार गैलरी" />
+                <item
+                    android:id="@+id/nav_drawer_statistics"
+                    android:icon="@drawable/ic_news"
+                    android:title="📊 आंकड़े व सांख्यिकी" />
+                <item
+                    android:id="@+id/nav_drawer_global"
+                    android:icon="@drawable/ic_districts"
+                    android:title="🌐 वैश्विक संपर्क" />
+            </menu>
+        </item>
+    </group>
+    
+    <!-- ऐप सेटिंग्स -->
+    <group android:id="@+id/group_settings" android:checkableBehavior="single">
+        <item android:title="⚙️ ऐप सेटिंग्स">
+            <menu>
+                <item
+                    android:id="@+id/nav_drawer_language"
+                    android:icon="@drawable/ic_menu"
+                    android:title="🌐 भाषा बदलें" />
+                <item
+                    android:id="@+id/nav_drawer_share"
+                    android:icon="@drawable/ic_explore"
+                    android:title="@string/drawer_share_app" />
+                <item
+                    android:id="@+id/nav_drawer_about_us"
+                    android:icon="@drawable/ic_home"
+                    android:title="@string/drawer_about_us" />
+                <item
+                    android:id="@+id/nav_drawer_contact"
+                    android:icon="@drawable/ic_news"
+                    android:title="@string/drawer_contact" />
+                <item
+                    android:id="@+id/nav_drawer_admin"
+                    android:icon="@drawable/ic_schemes"
+                    android:title="🔧 Admin Panel" />
+            </menu>
+        </item>
+    </group>
+</menu>

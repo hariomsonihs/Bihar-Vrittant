@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:type="linear"
+        android:angle="270"
+        android:startColor="#FFFFFFFF"
+        android:centerColor="#FFF8F8F8"
+        android:endColor="#FFEEEEEE" />
+    
+    <!-- Top border with Mithila colors -->
+    <stroke
+        android:width="2dp"
+        android:color="#40FF6B35" />
+</shape>

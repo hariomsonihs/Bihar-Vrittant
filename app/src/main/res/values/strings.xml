@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">बिहार वृत्तांत</string>
+    
+    <!-- Navigation Items -->
+    <string name="nav_home">होम</string>
+    <string name="nav_news">समाचार</string>
+    <string name="nav_districts">जिले</string>
+    <string name="nav_schemes">योजनाएं</string>
+    <string name="nav_explore">अन्वेषण</string>
+    
+    <!-- Drawer Menu Items -->
+    <string name="drawer_about_bihar">बिहार के बारे में</string>
+    <string name="drawer_tourism">पर्यटन</string>
+    <string name="drawer_government">सरकार</string>
+    <string name="drawer_education">शिक्षा</string>
+    <string name="drawer_culture">संस्कृति</string>
+    <string name="drawer_economy">अर्थव्यवस्था</string>
+    <string name="drawer_map">बिहार मैप</string>
+    <string name="drawer_official_links">आधिकारिक लिंक</string>
+    <string name="drawer_share_app">ऐप शेयर करें</string>
+    <string name="drawer_about_us">हमारे बारे में</string>
+    <string name="drawer_contact">संपर्क</string>
+    
+    <!-- Content Titles -->
+    <string name="title_bihar_news">बिहार समाचार</string>
+    <string name="title_districts">बिहार के जिले</string>
+    <string name="title_govt_schemes">सरकारी योजनाएं</string>
+    <string name="title_explore_bihar">बिहार अन्वेषण</string>
+    
+    <!-- Messages -->
+    <string name="loading">लोड हो रहा है...</string>
+    <string name="no_internet">इंटरनेट कनेक्शन नहीं है</string>
+    <string name="retry">पुनः प्रयास करें</string>
+    
+    <!-- About Bihar Content -->
+    <string name="bihar_description">बिहार भारत के पूर्वी भाग में स्थित एक राज्य है। यह अपनी समृद्ध सांस्कृतिक विरासत, ऐतिहासिक महत्व और शैक्षणिक परंपरा के लिए प्रसिद्ध है।</string>
+    
+    <!-- Share App -->
+    <string name="share_app_text">हमर बिहार ऐप डाउनलोड करें और बिहार की संपूर्ण जानकारी प्राप्त करें!</string>
+</resources>

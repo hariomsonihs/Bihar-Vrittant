@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Bihar Vrittant</string>
+    
+    <!-- Navigation Items -->
+    <string name="nav_home">Home</string>
+    <string name="nav_news">News</string>
+    <string name="nav_districts">Districts</string>
+    <string name="nav_schemes">Schemes</string>
+    <string name="nav_explore">Explore</string>
+    
+    <!-- Drawer Menu Items -->
+    <string name="drawer_about_bihar">About Bihar</string>
+    <string name="drawer_tourism">Tourism</string>
+    <string name="drawer_government">Government</string>
+    <string name="drawer_education">Education</string>
+    <string name="drawer_culture">Culture</string>
+    <string name="drawer_economy">Economy</string>
+    <string name="drawer_map">Bihar Map</string>
+    <string name="drawer_official_links">Official Links</string>
+    <string name="drawer_share_app">Share App</string>
+    <string name="drawer_about_us">About Us</string>
+    <string name="drawer_contact">Contact</string>
+    
+    <!-- Content Titles -->
+    <string name="title_bihar_news">Bihar News</string>
+    <string name="title_districts">Bihar Districts</string>
+    <string name="title_govt_schemes">Government Schemes</string>
+    <string name="title_explore_bihar">Explore Bihar</string>
+    
+    <!-- Messages -->
+    <string name="loading">Loading...</string>
+    <string name="no_internet">No internet connection</string>
+    <string name="retry">Retry</string>
+    
+    <!-- About Bihar Content -->
+    <string name="bihar_description">Bihar is a state located in the eastern part of India. It is famous for its rich cultural heritage, historical significance and educational tradition.</string>
+    
+    <!-- Share App -->
+    <string name="share_app_text">Download Bihar Vrittant app and get complete information about Bihar!</string>
+</resources>
